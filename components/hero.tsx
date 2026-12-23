@@ -6,7 +6,7 @@ import styles from "./hero.module.css";
 // One original, unretouched photograph across every viewport.
 const heroPortrait = {
   src: "/images/emanuele-hero.jpg",
-  alt: "Retrato de Emanuele Macedo sentada em uma cadeira, de roupa preta, em estúdio de fundo claro",
+  alt: "Retrato de Emanuele Macedo sorrindo, de roupa preta, com a mão no rosto",
 };
 
 export function Hero() {

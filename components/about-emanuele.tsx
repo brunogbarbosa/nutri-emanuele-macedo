@@ -25,9 +25,9 @@ function PortraitComposition() {
         <Image
           className={styles.portrait}
           src="/images/emanuele-sobre.jpg"
-          alt="Retrato de Emanuele Macedo de vestido preto, com a mão no queixo, sorrindo para a câmera"
-          width={1328}
-          height={1664}
+          alt="Retrato de Emanuele Macedo sentada em uma cadeira, de roupa preta, em estúdio de fundo claro"
+          width={1376}
+          height={1840}
           sizes="(max-width: 700px) 66vw, (max-width: 1100px) 53vw, 34vw"
         />
       </div>
